@@ -144,6 +144,19 @@
     <!-- Config manage & theme -->
     <string name="setting_config_manage">設定管理</string>
     <string name="setting_theme_settings">主題設定</string>
+    <string name="setting_spider_test">爬蟲檢測</string>
+    <string name="setting_spider_test_summary">新增 js · py · json 腳本</string>
+    <string name="spider_test_title">爬蟲檢測</string>
+    <string name="spider_test_start">開始檢測</string>
+    <string name="spider_test_hint">支援線上或本地的 .js / .py 爬蟲腳本，以及 .json 站點定義。檢測通過的腳本會保存並自動合併到目前使用的設定中。</string>
+    <string name="spider_test_name">站點名稱（可選）</string>
+    <string name="spider_test_script">腳本地址或本機路徑</string>
+    <string name="spider_test_choose">選擇本機腳本</string>
+    <string name="spider_test_ext">擴展參數 ext（可選）</string>
+    <string name="spider_test_keyword">檢測關鍵字</string>
+    <string name="spider_test_empty">請先填寫腳本地址或選擇本機檔案</string>
+    <string name="spider_test_running">正在檢測，請稍候…</string>
+    <string name="spider_test_added">已加入目前使用的設定</string>
     <string name="setting_config_summary">點播 · 直播</string>
     <string name="setting_theme_summary">桌布 · 主題</string>
     <string name="config_manage_title">設定管理</string>

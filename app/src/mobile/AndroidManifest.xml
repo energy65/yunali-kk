@@ -137,6 +137,11 @@
             android:name=".ui.activity.ThemeSettingActivity"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation" />
 
+        <activity
+            android:name=".ui.activity.SpiderTestActivity"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:windowSoftInputMode="adjustPan" />
+
         <receiver
             android:name=".receiver.ShortcutReceiver"
             android:exported="false" />

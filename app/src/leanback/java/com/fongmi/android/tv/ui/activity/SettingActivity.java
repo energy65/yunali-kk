@@ -96,6 +96,7 @@ public class SettingActivity extends BaseActivity implements DohDialog.Listener 
     @Override
     protected void initEvent() {
         mBinding.configManage.setOnClickListener(v -> ConfigManageActivity.start(this));
+        mBinding.spiderTest.setOnClickListener(v -> SpiderTestActivity.start(this));
         mBinding.themeSetting.setOnClickListener(v -> ThemeSettingActivity.start(this));
         mBinding.navigation.setOnItemSelectedListener(this::onNavigationItemSelected);
         mBinding.doh.setOnClickListener(this::setDoh);

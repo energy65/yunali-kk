@@ -145,6 +145,19 @@
     <!-- Config manage & theme -->
     <string name="setting_config_manage">Config management</string>
     <string name="setting_theme_settings">Theme settings</string>
+    <string name="setting_spider_test">Crawler test</string>
+    <string name="setting_spider_test_summary">Add js · py · json scripts</string>
+    <string name="spider_test_title">Crawler test</string>
+    <string name="spider_test_start">Test</string>
+    <string name="spider_test_hint">Supports online or local .js / .py spiders, and .json site definitions. Passed scripts are saved and merged into the current config.</string>
+    <string name="spider_test_name">Site name (optional)</string>
+    <string name="spider_test_script">Script URL or local path</string>
+    <string name="spider_test_choose">Choose local script</string>
+    <string name="spider_test_ext">Extension parameter (optional)</string>
+    <string name="spider_test_keyword">Test keyword</string>
+    <string name="spider_test_empty">Please enter a script or choose a local file</string>
+    <string name="spider_test_running">Testing, please wait…</string>
+    <string name="spider_test_added">Added to the current config</string>
     <string name="setting_config_summary">VOD · Live</string>
     <string name="setting_theme_summary">Wallpaper · Theme</string>
     <string name="config_manage_title">Config management</string>

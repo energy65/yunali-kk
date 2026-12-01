@@ -13,6 +13,7 @@ import com.fongmi.android.tv.bean.Site;
 import com.fongmi.android.tv.event.ConfigEvent;
 import com.fongmi.android.tv.event.RefreshEvent;
 import com.fongmi.android.tv.impl.Callback;
+import com.fongmi.android.tv.setting.CustomSiteSetting;
 import com.fongmi.android.tv.utils.Task;
 import com.fongmi.android.tv.utils.UrlUtil;
 import com.github.catvod.bean.Doh;
@@ -183,7 +184,9 @@ public class VodConfig extends BaseConfig {
     private void initSite(Config config, JsonObject object) {
         String spider = Json.safeString(object, "spider");
         BaseLoader.get().parseJar(spider, true);
-        setSites(Json.safeListElement(object, "sites").stream().map(e -> Site.objectFrom(e, spider)).distinct().collect(Collectors.toCollection(ArrayList::new)));
+        List<Site> list = Json.safeListElement(object, "sites").stream().map(e -> Site.objectFrom(e, spider)).distinct().collect(Collectors.toCollection(ArrayList::new));
+        for (Site custom : CustomSiteSetting.getAll()) if (list.stream().noneMatch(item -> item.getKey().equals(custom.getKey()))) list.add(CustomSiteSetting.runtime(custom));
+        setSites(list);
         Map<String, Site> items = Site.findAll().stream().collect(Collectors.toMap(Site::getKey, Function.identity()));
         getSites().forEach(site -> site.sync(items.get(site.getKey())));
         setHome(config, getSites().isEmpty() ? new Site() : getSites().stream().filter(item -> item.getKey().equals(config.getHome())).findFirst().orElse(getSites().get(0)), false);
@@ -196,6 +199,12 @@ public class VodConfig extends BaseConfig {
 
     public List<Site> getSites() {
         return sites == null ? Collections.emptyList() : sites;
+    }
+
+    public void addSite(Site site) {
+        if (site == null || site.isEmpty()) return;
+        if (sites == null) sites = new ArrayList<>();
+        if (sites.stream().noneMatch(item -> item.getKey().equals(site.getKey()))) sites.add(CustomSiteSetting.runtime(site));
     }
 
     private void setSites(List<Site> sites) {

@@ -144,6 +144,19 @@
     <!-- Config manage & theme -->
     <string name="setting_config_manage">配置管理</string>
     <string name="setting_theme_settings">主题设置</string>
+    <string name="setting_spider_test">爬虫检测</string>
+    <string name="setting_spider_test_summary">添加 js · py · json 脚本</string>
+    <string name="spider_test_title">爬虫检测</string>
+    <string name="spider_test_start">开始检测</string>
+    <string name="spider_test_hint">支持在线或本地的 .js / .py 爬虫脚本，以及 .json 站点定义。检测通过的脚本会保存并自动合并到当前使用的配置中。</string>
+    <string name="spider_test_name">站点名称（可选）</string>
+    <string name="spider_test_script">脚本地址或本地路径</string>
+    <string name="spider_test_choose">选择本地脚本</string>
+    <string name="spider_test_ext">扩展参数 ext（可选）</string>
+    <string name="spider_test_keyword">检测关键词</string>
+    <string name="spider_test_empty">请先填写脚本地址或选择本地文件</string>
+    <string name="spider_test_running">正在检测，请稍候…</string>
+    <string name="spider_test_added">已加入当前使用的配置</string>
     <string name="setting_config_summary">点播 · 直播</string>
     <string name="setting_theme_summary">壁纸 · 主题</string>
     <string name="config_manage_title">配置管理</string>

@@ -23,6 +23,7 @@ import com.fongmi.android.tv.setting.PlayerSetting;
 import com.fongmi.android.tv.setting.Setting;
 import com.fongmi.android.tv.ui.activity.ConfigManageActivity;
 import com.fongmi.android.tv.ui.activity.HomeActivity;
+import com.fongmi.android.tv.ui.activity.SpiderTestActivity;
 import com.fongmi.android.tv.ui.activity.ThemeSettingActivity;
 import com.fongmi.android.tv.ui.base.BaseFragment;
 import com.fongmi.android.tv.ui.dialog.HistoryDialog;
@@ -94,6 +95,7 @@ public class SettingFragment extends BaseFragment {
     @Override
     protected void initEvent() {
         mBinding.configManage.setOnClickListener(v -> ConfigManageActivity.start(requireActivity()));
+        mBinding.spiderTest.setOnClickListener(v -> SpiderTestActivity.start(requireActivity()));
         mBinding.themeSetting.setOnClickListener(v -> ThemeSettingActivity.start(requireActivity()));
         mBinding.vodHome.setOnClickListener(this::onVodHome);
         mBinding.vodHistory.setOnClickListener(this::onVodHistory);
