@@ -142,6 +142,11 @@
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
             android:windowSoftInputMode="adjustPan" />
 
+        <activity
+            android:name=".ui.activity.SpiderGenerateActivity"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:windowSoftInputMode="adjustPan" />
+
         <receiver
             android:name=".receiver.ShortcutReceiver"
             android:exported="false" />
